@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/flights
+    username: ${DB_USER:postgres}
+    password: ${DB_PASSWORD:postgres}
+  jpa:
+    hibernate.ddl-auto: validate
+    open-in-view: false
+amadeus:
+  base-url: https://test.api.amadeus.com   # use https://api.amadeus.com for production
+  client-id: ${AMADEUS_CLIENT_ID}
+  client-secret: ${AMADEUS_CLIENT_SECRET}
